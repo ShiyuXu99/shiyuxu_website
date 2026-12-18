@@ -1,15 +1,64 @@
 import {
+    decoImg,
     graphingInlineImg,
     mentalHealthDashboardImg,
     pairProgrammingImg,
     pawsImg,
     smartHomeImg,
+    thoughtGpsImg,
 } from "../assets/images/publicationImages";
 import {pair_programming} from "../assets/PDF";
 import {smart_home_privacy} from "../assets/PDF";
 import { Publication } from "../types/publication";
 
 export const publicationContents : Publication[] = [
+    {
+        id: 'thought-gps',
+        imageUrl: thoughtGpsImg,
+        title: '"It Wouldn\'t Have Been So Apparent to Me": Evaluating How Thought-Level Progress Tracking Supports Psychosocial Goals',
+        authors: [
+            { name: 'Shiyu Xu', isBold: true },
+            { name: 'Ruishi Zou' },
+            { name: 'Anna R. Van Meter' },
+            { name: 'Addie Weaver' },
+            { name: 'Emily Mower Provost' },
+            { name: 'Daniel A. Adler' },
+        ],
+        conference: 'CHI 2027',
+        status: 'Conditionally accepted',
+        urls: {
+            preprintUrl: 'https://arxiv.org/abs/2610.27238',
+        },
+    },
+    {
+        id: 'deco',
+        imageUrl: decoImg,
+        title: 'Deco: Extending Cherished Physical Objects into AI Companion Agents through Dual Embodiment',
+        authors: [
+            { name: 'Zhihan Jiang' },
+            { name: 'Mengyuan Millie Wu' },
+            { name: 'Ruishi Zou' },
+            { name: 'Shiyu Xu', isBold: true },
+            { name: 'Xun Qian' },
+            { name: 'Emma Macmanus' },
+            { name: 'Steven Liao' },
+            { name: 'Ping Zhang' },
+            { name: 'Bingsheng Yao' },
+            { name: 'Tingyu Cheng' },
+            { name: 'James L. David' },
+            { name: 'Nabila El-Bassel' },
+            { name: 'Lena Mamykina' },
+            { name: 'Frances R. Levin' },
+            { name: 'Ryan Sultan' },
+            { name: 'Dakuo Wang' },
+            { name: 'Xuhai Xu' },
+        ],
+        conference: 'CHI 2027',
+        status: 'Conditionally accepted',
+        urls: {
+            preprintUrl: 'https://arxiv.org/abs/2605.03882',
+        },
+    },
     {
         id: '3',
         imageUrl: mentalHealthDashboardImg,
@@ -33,7 +82,7 @@ export const publicationContents : Publication[] = [
         conference: 'CHI2026',
         award: 'Best Paper Honorable Mention (top 5%)',
         urls: {
-            paperUrl: 'https://arxiv.org/abs/2601.14641',
+            preprintUrl: 'https://arxiv.org/abs/2601.14641',
             paperWebsiteUrl: 'https://sea-lab.space/MIND/',
             githubUrl: 'https://github.com/sea-lab-space/MIND',
         }

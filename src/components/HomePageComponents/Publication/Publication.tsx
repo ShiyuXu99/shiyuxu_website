@@ -92,6 +92,7 @@ const PublicationComponent = () => {
                                 component="div"
                                 sx={{
                                     color: 'text.secondary',
+                                    fontSize: '14.5px',
                                     lineHeight: 1.55,
                                 }}
                             >
@@ -127,6 +128,11 @@ const PublicationComponent = () => {
                                     }}
                                     label={pub.conference}
                                 />
+                                {pub.status && (
+                                    <Typography component="span" variant="body2" color="text.secondary" sx={{ fontStyle: 'italic' }}>
+                                        <span aria-hidden="true">* </span>{pub.status}
+                                    </Typography>
+                                )}
                                 {pub.award && (
                                     <Box
                                         sx={{
@@ -165,13 +171,7 @@ const PublicationComponent = () => {
                                     minHeight: '28px',
                                 }}
                             >
-                                <ResourceLinks
-                                    pdfUrl= {pub.urls?.pdfUrl}
-                                    paperUrl={pub.urls?.paperUrl}
-                                    presentationUrl={pub.urls?.presentationUrl}
-                                    paperWebsiteUrl={pub.urls?.paperWebsiteUrl}
-                                    githubUrl={pub.urls?.githubUrl}
-                                />
+                                <ResourceLinks {...pub.urls} />
                             </Box>
                         </Box>
                     </Box>

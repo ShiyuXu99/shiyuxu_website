@@ -2,6 +2,7 @@ import { Box, Button, Collapse, Typography } from '@mui/material';
 import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
 import KeyboardArrowUpIcon from '@mui/icons-material/KeyboardArrowUp';
 import { Fragment, useState } from 'react';
+import Banner from '../../CustomComponents/Banner/Banner';
 import CustomLink from '../../CustomComponents/CustomLink';
 import { aboutMeContent } from "../../../contents/AboutMeContent";
 import { AboutInlineSegment, AboutParagraph } from '../../../types/about';
@@ -88,6 +89,14 @@ const AboutMe = () => {
                 >
                     {isMentorsExpanded ? 'show less about me' : 'show more about me'}
                 </Button>
+            </Box>
+            <Box mt={2} width={'100%'}>
+                <Banner variant="info">
+                    <Typography variant="body1">
+                        👋 I’ll be a Student Volunteer at UIST 2026! If you’re attending,
+                        come say hi—I’d love to connect!
+                    </Typography>
+                </Banner>
             </Box>
         </Box>
     );

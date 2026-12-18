@@ -1,41 +1,59 @@
-import {Box, Button} from '@mui/material';
+import {Box, Button, SvgIcon} from '@mui/material';
 import { useTheme } from '@mui/material/styles';
-import PictureAsPdfIcon from '@mui/icons-material/PictureAsPdf';
-import LinkIcon from '@mui/icons-material/Link';
+import LibraryBooksOutlinedIcon from '@mui/icons-material/LibraryBooksOutlined';
 import SlideshowIcon from '@mui/icons-material/Slideshow';
 import LanguageIcon from '@mui/icons-material/Language';
 import GitHubIcon from '@mui/icons-material/GitHub';
 
-interface ResourceLinksProps {
-    pdfUrl?: string;
-    paperUrl?: string;
-    paperWebsiteUrl?: string;
-    presentationUrl?: string;
-    githubUrl?: string;
-}
+import { PublicationUrls } from '../../../types/publication';
+
+const PdfFileIcon = () => (
+    <SvgIcon>
+        <path
+            d="M5 2.75h8.75L19 8v13.25H5V2.75Zm8.75 0V8H19"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.6"
+            strokeLinejoin="round"
+        />
+        <path
+            d="M9 17.5c-1 0-.4-1.4 1.2-2.2 1.8-.9 4.9-1.3 5.5-.4.5.8-.8 1.3-1.8.7-1.5-.9-2.9-3.4-3-4.6-.1-1.1 1-1.4 1.1-.1.2 1.9-1.8 6.6-3 6.6Z"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.05"
+            strokeLinejoin="round"
+        />
+    </SvgIcon>
+);
 
 const ResourceLinks = ({
                            pdfUrl,
                            paperUrl,
+                           preprintUrl,
                            paperWebsiteUrl,
                            presentationUrl,
                            githubUrl,
-                       }: ResourceLinksProps) => {
+                       }: PublicationUrls) => {
     const theme = useTheme();
 
     const links = [
         {
             name: 'PDF',
-            icon: <PictureAsPdfIcon />,
+            icon: <PdfFileIcon />,
             url: pdfUrl,
             color: theme.palette.text.primary
         },
         {
             name: 'Paper',
-            icon: <LinkIcon />,
+            icon: <PdfFileIcon />,
             url: paperUrl,
             color: theme.palette.text.primary
-
+        },
+        {
+            name: 'Preprint',
+            icon: <LibraryBooksOutlinedIcon />,
+            url: preprintUrl,
+            color: theme.palette.text.primary
         },
         {
             name: 'Website',
@@ -76,7 +94,7 @@ const ResourceLinks = ({
                         py: 0.375,
                         minWidth: 0,
                         '& .MuiButton-startIcon': {
-                            marginRight: '7px',
+                            marginRight: '4px',
                             '& > *:first-of-type': {
                                 fontSize: '1rem',
                             },

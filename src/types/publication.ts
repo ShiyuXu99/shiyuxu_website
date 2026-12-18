@@ -1,6 +1,7 @@
 export interface PublicationUrls {
     pdfUrl?: string;
     paperUrl?: string;
+    preprintUrl?: string;
     presentationUrl?: string;
     paperWebsiteUrl?: string;
     githubUrl?: string;
@@ -18,6 +19,7 @@ export interface Publication {
     title: string;
     authors: PublicationAuthor[];
     conference: string;
+    status?: string;
     award?: string;
     introduction?: string;
     urls?: PublicationUrls;

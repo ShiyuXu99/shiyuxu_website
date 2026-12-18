@@ -25,7 +25,7 @@ const Profile = () => {
                 }}
             />
             <Typography variant="h1">Shiyu (Rayne) Xu</Typography>
-            <IconText icon={<LocationOnIcon />} iconSize={"medium"} text="Seattle, WA" />
+            <IconText icon={<LocationOnIcon />} iconSize={"medium"} text="Ann Arbor, MI" />
             <SocialLinks/>
         </Box>
     );

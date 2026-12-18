@@ -1,4 +1,5 @@
 import React from "react";
+import CustomLink from "../components/CustomComponents/CustomLink";
 
 export interface NewsItem {
     message: React.ReactNode;
@@ -7,6 +8,19 @@ export interface NewsItem {
 
 
 export const newsItems: NewsItem[] = [
+    {
+        message: (
+            <>
+                Our poster received the <strong>Social Impact Award</strong> at the 2026{' '}
+                <CustomLink
+                    text="University of Michigan AI Symposium"
+                    href="https://ai.engin.umich.edu/events/2026-ai-symposium/"
+                />
+                !
+            </>
+        ),
+        date: 'Oct 2026',
+    },
     {
         message: 'Our paper MIND was conditionally accepted to CHI 2026. See you in Barcelona!\n',
         date: 'Jan 2026',
